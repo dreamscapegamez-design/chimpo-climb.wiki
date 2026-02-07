@@ -6,4 +6,4 @@ Welcome to the official documentation wiki for **Chimpo Climb**, a VR climbing g
 - [[Gameplay]]
 - [[Movement System]]
 - [[Arm Upgrades and Materials]]
-- [[Development]]
+- [[Design and Inspiration]]
