@@ -3,4 +3,4 @@
 - [[Gameplay]]
 - [[Movement System]]
 - [[Arm Upgrades and Materials]]
-- [[Development]]
+- [[Design and Inspiration]]
