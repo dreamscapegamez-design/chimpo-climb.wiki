@@ -6,4 +6,8 @@ Climbing emphasizes deliberate progression over speed, creating a high-risk, hig
 
 ### Video of gameplay:
 
-[!Chimpo Climb Gameplay](![](https://img.youtube.com/vi/gxUep47hZ9o&t/0.jpg)](https://youtube.com/watch?v=gxUep47hZ9o&t)
+[!Chimpo Climb Gameplay](![](https://img.youtube.com/vi//0.jpg)](https://youtube.com/watch?v=gxUep47hZ9o&t)
+
+## Gameplay Video
+
+[![Chimpo Climb Gameplay](https://img.youtube.com/vi/gxUep47hZ9o&t/0.jpg)](https://www.youtube.com/watch?v=gxUep47hZ9o&t)
