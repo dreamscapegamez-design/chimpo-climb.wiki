@@ -5,4 +5,3 @@ A core progression mechanic involves extracting materials from the environment t
 The material system encourages exploration and strategic decision-making, as stronger upgrades enable players to access more challenging routes and survive longer, more demanding climbs.
 
 
-[[Home]]
